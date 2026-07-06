@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Francisco Trabucco 👋
 
-<!--
-**ftrabucco/ftrabucco** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an SDET / QA Automation Engineer based in Córdoba, Argentina, with 7+ years of experience in software testing, test automation, API testing, CI/CD, and quality engineering.
 
-Here are some ideas to get you started:
+I work mainly with UI and API automation, automation framework development, regression pipelines, test reporting, and CI/CD integration.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I also enjoy building backend projects and using them as realistic environments to practice automation, testing strategies, and AI-assisted QA workflows.
+
+---
+
+## Tech Stack
+
+**Automation:** Playwright, Selenium, RestAssured, Postman/Newman, Karate, Serenity BDD, Cucumber  
+**Languages:** Java, JavaScript, TypeScript, Python  
+**Backend:** Node.js, Express, PostgreSQL, Sequelize  
+**CI/CD & Tools:** GitHub Actions, Jenkins, Docker, Allure, Git
+
+---
+
+## Projects
+
+Some of the things I'm working on or improving:
+
+- Personal finance app with Node.js, Express and PostgreSQL
+- UI automation frameworks
+- API automation frameworks
+- CI/CD test execution and reporting
+- AI-assisted testing experiments
+
+---
+
+## Contact
+
+- LinkedIn: [Francisco Trabucco](https://www.linkedin.com/in/francisco-trabucco/)
